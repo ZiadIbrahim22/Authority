@@ -1504,7 +1504,7 @@ const IncidentReports = () => {
           id: r.report_ID || r.id,
           category: r.category,
           priority: 'Low',
-          aiClass: r.confidence ? `${r.confidence}%` : '0%',
+          aiClass: r.confidence ? `${r.confidence}` : '0%',
           status: r.status,
           location: r.location,
           time: r.dateTime || r.time || r.createdAt || new Date().toISOString(),
@@ -1608,7 +1608,7 @@ const IncidentReports = () => {
       const arr = Array.isArray(data) ? data : data.data || [];
       const mapped = arr.map((r) => ({
         id: r.report_ID, category: r.category, priority: 'Low',
-        aiClass: r.confidence ? `${r.confidence}%` : '0%',
+        aiClass: r.confidence ? `${r.confidence}` : '0%',
         time: r.dateTime || r.time || r.createdAt || new Date().toISOString(),
         status: r.status, location: r.location, reporter: r.citizenName, description: '',
       }));
