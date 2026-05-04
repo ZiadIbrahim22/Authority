@@ -1,6 +1,5 @@
 {
-    "rewrites": [
-      { "source": "/Authority", "destination": "/Authority/index.html" },
-      { "source": "/Authority/(.*)", "destination": "/Authority/index.html" }
-    ]
-  }
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
