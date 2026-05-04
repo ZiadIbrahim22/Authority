@@ -2,7 +2,6 @@
   "name": "graduation3",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://ziadibrahim22.github.io/Authority",
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
     "@testing-library/dom": "^10.4.1",
