@@ -13234,7 +13234,7 @@ function App() {
     // ✅ AppProvider اللفّ الخارجي — بيوفر theme و language لكل الصفحات
     <AppProvider>
       <IncidentProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/Authority">
           <Routes>
             {/* صفحات بدون Layout */}
             <Route path="/"       element={<LoginPage />} />
